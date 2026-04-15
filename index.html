@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Case Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Case Management Dashboard</h1>
+
+  <!-- Input -->
+  <div class="form-box">
+    <input type="text" id="caseInput" placeholder="Enter case name...">
+    <button onclick="addCase()">Add Case</button>
+  </div>
+
+  <!-- Search -->
+  <input type="text" id="searchInput" placeholder="Search case..." onkeyup="searchCase()">
+
+  <!-- Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Case Name</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="caseTable"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

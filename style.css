@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* main box */
+.container {
+  width: 60%;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* title */
+h1 {
+  text-align: center;
+  color: #1f2a44;
+  margin-bottom: 20px;
+}
+
+/* input section */
+.form-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+#caseInput {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #243b55;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  background: #243b55;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #141e30;
+}
+
+/* search */
+#searchInput {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+
+/* table */
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+th {
+  background: #243b55;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+/* buttons */
+.edit-btn {
+  background: #4caf50;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background: #e74c3c;
+}
